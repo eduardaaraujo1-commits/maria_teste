@@ -52,6 +52,46 @@ main {
 }
 
 
+/* ================= BOTÕES ================= */
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.botoes input {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botoes input[type="submit"] {
+    background: #2ea043;
+    color: white;
+}
+
+.botoes input[type="submit"]:hover {
+    background: #237a3b;
+    transform: translateY(-3px);
+}
+
+.botoes input[type="reset"] {
+    background: #ececec;
+    color: #444;
+}
+
+.botoes input[type="reset"]:hover {
+    background: #dcdcdc;
+    transform: translateY(-3px);
+}
+
+
 /* ================= CADA SALA ================= */
 
 .sala {
