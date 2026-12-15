@@ -90,6 +90,12 @@ form input[type="password"]:focus {
     box-shadow: 0 0 10px rgba(46, 160, 67, 0.25);
 }
 
+.logo {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 20px auto 0;
+}
 /* ================= BOTÕES ================= */
 
 .botoes {
